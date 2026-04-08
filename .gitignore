@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm
+.idea/
+
+# Base de datos local
+database/tasks.db
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Identificador de proyecto
+identifier.sqlite
+
+# Configuración local del entorno de desarrollo
+.claude/
