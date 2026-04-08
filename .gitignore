@@ -20,6 +20,3 @@ Thumbs.db
 
 # Identificador de proyecto
 identifier.sqlite
-
-# Configuración local del entorno de desarrollo
-.claude/
